@@ -16,7 +16,8 @@ Original illustrated goods and independent creative experiments. **TS69** is a s
 
 ## Selected systems
 
-- **[Sentient Core](https://github.com/thotsl4yer69/sentient-core)** — privacy-first local AI assistant architecture for NVIDIA Jetson, combining local inference, speech, memory and service orchestration. *Active prototype.*
+- **[Sentient Core (Cortana)](https://github.com/thotsl4yer69/sentient-core)** — privacy-first local AI assistant for NVIDIA Jetson Orin Nano + Home Assistant: local inference, speech in/out, persistent memory, task execution (media requests, speak-through-any-speaker), presence sensing, heartbeat initiative, and multi-model swapping (chat / vision / decision roles). *Active prototype; capability phases in review, nothing deployed without live verification.*
+- **Operator-first home system** — every AI capability ships with a human-operable path and real UX, so the house still works when the AI, tokens or credits don't. Home Assistant, media automation with safe size defaults, RTL-SDR sensing (rtl_433 / OpenWebRX+), ESP32 nodes, and a rigged VRM avatar body for the assistant. *In active build.*
 - **[DRIFTER](https://github.com/thotsl4yer69/drifter)** — Raspberry Pi vehicle intelligence research spanning OBD-II/CAN telemetry, diagnostics, logging, alerts and dashboard output. *Active prototype.*
 - **[HexPlayer](https://github.com/thotsl4yer69/Hexplayer)** — physical NFC album tiles mapped to Spotify playback through a headless Raspberry Pi service. *Working prototype.*
 - **[Mixdown](https://github.com/thotsl4yer69/mixdown)** — Android feed and media-system experiments involving React Native, Kotlin, native media integration and adaptive ranking. *Active prototype.*
@@ -26,7 +27,7 @@ Original illustrated goods and independent creative experiments. **TS69** is a s
 
 ## Technical surface
 
-`Python` · `FastAPI` · `React` · `TypeScript` · `Kotlin` · `Android` · `Raspberry Pi` · `NVIDIA Jetson` · `MQTT` · `Redis` · `PostgreSQL` · `Supabase` · `Docker` · `Linux/systemd` · `CAN/OBD-II` · `NFC/RFID` · `computer vision` · `local LLMs` · `speech systems`
+`Python` · `FastAPI` · `React` · `TypeScript` · `Kotlin` · `Android` · `Raspberry Pi` · `NVIDIA Jetson` · `ESP32` · `Home Assistant` · `MQTT` · `Redis` · `PostgreSQL` · `Supabase` · `Docker` · `Linux/systemd` · `Tailscale` · `CAN/OBD-II` · `NFC/RFID` · `RTL-SDR` · `computer vision` · `local LLMs` · `speech systems` · `Blender / VRM`
 
 ## Working method
 
@@ -37,7 +38,7 @@ Original illustrated goods and independent creative experiments. **TS69** is a s
 
 ## Current direction
 
-I am available for bounded prototype work, technical discovery and systems-integration problems involving AI, software and real-world devices.
+Currently building: Cortana's capability stack (tasks via Home Assistant, multi-model swapping, camera vision with an opt-in allowlist), an operator-first console for running the house without AI dependency, and RF sensing around the home. I am available for bounded prototype work, technical discovery and systems-integration problems involving AI, software and real-world devices — Home Assistant / local-AI builds, media servers, voice assistants and rescue jobs on half-finished smart-home setups.
 
 
 [Browse repositories](https://github.com/thotsl4yer69?tab=repositories)
